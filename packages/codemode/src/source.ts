@@ -3,8 +3,8 @@
  *
  * ```js
  * // @options: {"max_output_tokens": 2000, "timeout_ms": 30000}
- * const text = await tools.read({ path: "package.json" });
- * text(JSON.parse(text).name);
+ * const source = await tools.read({ path: "package.json" });
+ * text(JSON.parse(source).name);
  * ```
  */
 
