@@ -605,7 +605,7 @@ list.setFilter("opt"); // Filter items
 ```
 
 **Controls:**
-- Mouse move/wheel: Highlight rows in alternate-screen mode
+- Mouse wheel: Highlight rows in alternate-screen mode
 - Click: Select a row
 - Arrow keys: Navigate
 - Enter: Select
@@ -647,7 +647,7 @@ settings.updateValue("theme", "light");
 ```
 
 **Controls:**
-- Mouse move/wheel: Highlight rows in alternate-screen mode
+- Mouse wheel: Highlight rows in alternate-screen mode
 - Click: Activate a row
 - Arrow keys: Navigate
 - Enter/Space: Activate (cycle value or open submenu)
